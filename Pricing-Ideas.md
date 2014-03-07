@@ -1,0 +1,28 @@
+## Pricing ideas and monetization strategy
+
+This is just a document to plan out ideas for monetizing the service for if it becomes more popular.
+
+Ideally, it would be nice to keep the service free and donation-based, but that relies on users actually donating to meet server costs. So this is just a way to plan ahead.
+
+#### Free Tier
+- No registration (may change in the future)
+- 10 slots
+- No admin features or advanced capabilities
+- This is just to gain active users
+- Offer upgrades/ads?
+- $0.00/Free
+
+#### Upgraded Tier
+
+#### Pro Tier
+
+## Questions
+- Per slot pricing? Or in bundles? (25 max, 50 max, 100 max, etc...)
+
+## Competitor Pricing
+- [https://www.mumbleserverhost.com](https://www.mumbleserverhost.com)
+- [http://www.typefrag.com/services/mumble-hosting](http://www.typefrag.com/services/mumble-hosting)
+- [https://www.mymumble.com/mumble-server-hosting](https://www.mymumble.com/mumble-server-hosting)
+- [https://www.mumbleboxes.com/orders/new](https://www.mumbleboxes.com/orders/new)
+- [http://www.mumble.com/mumble-server-pricing.php](http://www.mumble.com/mumble-server-pricing.php)
+- [http://www.gotmumble.com/](http://www.gotmumble.com/)
