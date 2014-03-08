@@ -1,0 +1,1 @@
+- Statistics page showing off details of servers created, users online, etc... using D3 or some other cool library.
