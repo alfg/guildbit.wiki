@@ -1,6 +1,7 @@
 #### Ideas
 - Statistics page showing off details of servers created, users online, etc... using D3 or some other cool library.
 - URL Shortener service (guildbit.com/fD34j)
+- Quality rating on server page. Since it's hard to test quality of the codec, bandwidth and latency, we should add some type of rating system on the server page to get feedback on quality.
 
 
 #### Links to interesting stuff
