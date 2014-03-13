@@ -10,6 +10,7 @@
 
 #### Links to interesting stuff
 - http://beepboopbeepbeep.blogspot.com/2012/06/getting-started-with-mumble-ruby.html
+- http://stats.mumble.info/
 
 #### Monitoring stuff
 - https://github.com/scoutapp/scout_realtime
