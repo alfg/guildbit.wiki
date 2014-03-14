@@ -5,6 +5,7 @@
 - Research Bandwidth/System monitor dashboards with some kind of API.
 - Add some type of realtime monitoring and logging platform. See link below.
 - Dockerfile to build murmur hosts, completely packaged with all necessary config and packages.
+- Simple blog for adding short updates and changelogs. Nothing fancy, just static html.
 
 
 
