@@ -4,6 +4,8 @@
 - Quality rating on server page. Since it's hard to test quality of the codec, bandwidth and latency, we should add some type of rating system on the server page to get feedback on quality.
 - Dockerfile to build murmur hosts, completely packaged with all necessary config and packages.
 - First translated language to be French? According to linked source below it is the 2nd highest country for Mumble usage
+- Sending automated messages to mumble chat when time is expiring. Possible 'ping' noise?
+- Possible to stream output audio to web browser so user doesn't have to log into mumble
 
 ##### Done
 - ~~Simple blog for adding short updates and changelogs. Nothing fancy, just static html~~
