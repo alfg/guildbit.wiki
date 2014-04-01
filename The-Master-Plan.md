@@ -1,4 +1,4 @@
-The master plan is to rule of the worlds... with Mumble.
+The master plan is to rule all of the worlds... with Mumble.
 
 Short Term Goals
 -----
