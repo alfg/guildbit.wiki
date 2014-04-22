@@ -15,8 +15,8 @@
 - ~~Quality rating on server page. Since it's hard to test quality of the codec, bandwidth and latency, we should add some type of rating system on the server page to get feedback on quality.~~
 
 ### Concerns
-- Port range might need to be remapped to allow a wider range of virtual servers. Thinking 49152 through 65535 according to [source](http://stackoverflow.com/questions/218839/assigning-tcp-ip-ports-for-in-house-application-use)
-- This bug https://github.com/alfg/guildbit/issues/3
+- ~~Port range might need to be remapped to allow a wider range of virtual servers. Thinking 49152 through 65535 according to [source](http://stackoverflow.com/questions/218839/assigning-tcp-ip-ports-for-in-house-application-use)~~
+- ~~This bug https://github.com/alfg/guildbit/issues/3~~
 
 ### Links to interesting stuff
 - http://beepboopbeepbeep.blogspot.com/2012/06/getting-started-with-mumble-ruby.html
