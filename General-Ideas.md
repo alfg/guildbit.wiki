@@ -6,6 +6,7 @@
 - Sending automated messages to mumble chat when time is expiring. Possible 'ping' noise?
 - Possible to stream output audio to web browser so user doesn't have to log into mumble?
 - FAQs/Troubleshooting section for common issues. (Cert issues, passwords)
+- Add Steam OpenID provider (http://flask.pocoo.org/snippets/42/)
 
 ##### Done
 - ~~Simple blog for adding short updates and changelogs. Nothing fancy, just static html~~
