@@ -19,8 +19,12 @@ Ideally, it would be nice to keep the service free and donation-based, but that 
 - User purchases a package. Email is sent to user with unique url which leads to a custom server creation form.
 - Admin privileges (admin access via unique url)
  
-#### Pro
-TBA
+#### Pricing Chart
+
+| Slots | Duration | Price |
+----------------------------
+| 10 | 4-24 Hours | $0.00 |
+| 15 | 30 Days | $5.00 |
 
 ## Questions
 - ~~Per slot pricing? Or in bundles? (25 max, 50 max, 100 max, etc...)~~
