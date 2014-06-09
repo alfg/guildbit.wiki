@@ -4,7 +4,7 @@ This is just a document to plan out ideas for monetizing the service for if it b
 
 Ideally, it would be nice to keep the service free and donation-based, but that relies on users actually donating to meet server costs. So this is just a way to plan ahead.
 
-#### Free Tier
+#### Free
 - No registration (may change in the future)
 - 10 slots
 - No admin features or advanced capabilities
@@ -12,12 +12,18 @@ Ideally, it would be nice to keep the service free and donation-based, but that 
 - Offer upgrades/ads?
 - $0.00/Free
 
-#### Upgraded Tier
-
-#### Pro Tier
+#### Upgrades
+- No registration (token based)
+- Starting at 15 slots($5) for 30 days
+- Coinbase/Stripe integration
+- User purchases a package. Email is sent to user with unique url which leads to a custom server creation form.
+- Admin privileges (admin access via unique url)
+ 
+#### Pro
+TBA
 
 ## Questions
-- Per slot pricing? Or in bundles? (25 max, 50 max, 100 max, etc...)
+- ~~Per slot pricing? Or in bundles? (25 max, 50 max, 100 max, etc...)~~
 
 ## Competitor Pricing
 - [https://www.mumbleserverhost.com](https://www.mumbleserverhost.com)
