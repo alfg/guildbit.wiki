@@ -19,3 +19,12 @@ scout_realtime start
 ```
 
 http://stackoverflow.com/questions/1156759/webrick-is-very-slow-to-respond-how-to-speed-it-up
+
+#### Setting SuperUser on a virtual server
+```
+sudo /usr/sbin/murmurd -ini /etc/mumble-server.ini -supw [password] [id]
+```
+
+This will create a SuperUser password for the virtual server ID. If none is given, 1 will be used.
+
+This also sets the password without having to restart the server.
