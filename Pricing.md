@@ -14,8 +14,8 @@ Ideally, it would be nice to keep the service free and donation-based, but that 
 
 #### Upgrades
 - No registration (token based)
-- Starting at 15 slots($5) for 30 days
-- Coinbase/Stripe integration
+- Starting at 25 slots/1 week
+- Coinbase/Stripe/Paypal integration
 - User purchases a package. Email is sent to user with unique url which leads to a custom server creation form.
 - Admin privileges (admin access via unique url)
  
@@ -25,7 +25,10 @@ Ideally, it would be nice to keep the service free and donation-based, but that 
 | Slots | Duration | Price |
 | ---- | ------ | ------ |
 | 10 | 4-24 Hours | $0.00 |
-| 15 | 30 Days | $5.00 |
+| 25 | 7 Days | $2.00 |
+| 25 | 14 Days | $3.00 |
+| 25 | 30 Days | $5.00 |
+
 
 
 ## Questions
