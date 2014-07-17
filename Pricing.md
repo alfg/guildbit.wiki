@@ -13,12 +13,15 @@ Ideally, it would be nice to keep the service free and donation-based, but that 
 - $0.00/Free
 
 #### Upgrades
-- No registration (token based)
-- Starting at 25 slots/1 week
-- Coinbase/Stripe/Paypal integration
-- User purchases a package. Email is sent to user with unique url which leads to a custom server creation form.
-- Admin privileges (admin access via unique url)
- 
+- [x] No registration (token based)
+- [x] Starting at 25 slots/1 week
+- [x] Coinbase/Stripe/Paypal integration
+- [x] User purchases a package. Email is sent to user with unique url which leads to a custom server creation form.
+- [x] SuperUser account for Mumble server
+- [ ] Custom subdomain (diamond.guildbit.com)
+- [ ] Choose open port in port range
+- [ ] Premium servers not shared with free servers
+
 #### Pricing Chart
 
 
