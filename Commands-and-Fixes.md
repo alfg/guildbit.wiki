@@ -28,3 +28,6 @@ sudo /usr/sbin/murmurd -ini /etc/mumble-server.ini -supw [password] [id]
 This will create a SuperUser password for the virtual server ID. If none is given, 1 will be used.
 
 This also sets the password without having to restart the server.
+
+### Database Migrations
+Refer to http://blog.miguelgrinberg.com/post/flask-migrate-alembic-database-migration-wrapper-for-flask as a user guide for a general idea on migrations.
