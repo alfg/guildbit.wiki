@@ -29,5 +29,7 @@ This will create a SuperUser password for the virtual server ID. If none is give
 
 This also sets the password without having to restart the server.
 
-### Database Migrations
+#### Database Migrations
 Refer to http://blog.miguelgrinberg.com/post/flask-migrate-alembic-database-migration-wrapper-for-flask as a user guide for a general idea on migrations.
+
+Also https://github.com/miguelgrinberg/Flask-Migrate as a resource.
