@@ -8,6 +8,7 @@
 - FAQs/Troubleshooting section for common issues. (Cert issues, passwords)
 - Add Steam OpenID provider (http://flask.pocoo.org/snippets/42/)
 - Shorter uuid URLs (https://github.com/stochastic-technologies/shortuuid)
+- Rate limiting (http://flask-limiter.readthedocs.org/en/latest/)
 
 ##### Done
 - ~~Simple blog for adding short updates and changelogs. Nothing fancy, just static html~~
