@@ -33,3 +33,31 @@ This also sets the password without having to restart the server.
 Refer to http://blog.miguelgrinberg.com/post/flask-migrate-alembic-database-migration-wrapper-for-flask as a user guide for a general idea on migrations.
 
 Also https://github.com/miguelgrinberg/Flask-Migrate as a resource.
+
+#### Removing faulty murmur virtual servers
+Occasionally there are some connectivity issues when users are creating servers which lead to some "dead" servers that are created, but not running. These must be removed via iPython with Ice until there's an admin tool to remove these programatically.
+
+```shell
+$ ssh alf@ny.guildbit.com
+$ cd /srv/murmur-rest
+$ . env/bin/activate
+$ ipython
+```
+
+```python
+import os
+import settings
+import Ice
+Ice.loadSlice('', ['-I' + Ice.getSliceDir(), os.path.join(settings.MURMUR_ROOT, settings.SLICE_FILE)])
+import Murmur
+ice = Ice.initialize()
+proxy = ice.stringToProxy(settings.ICE_HOST.encode('ascii'))
+meta = Murmur.MetaPrx.checkedCast(proxy)
+
+## Replace ID with mumble_instance id
+server = meta.getServer({id})
+server.stop()
+server.delete()
+```
+
+and that should do it.
