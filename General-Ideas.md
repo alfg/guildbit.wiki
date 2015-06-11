@@ -6,8 +6,6 @@
 - Sending automated messages to mumble chat when time is expiring. Possible 'ping' noise?
 - Possible to stream output audio to web browser so user doesn't have to log into mumble?
 - FAQs/Troubleshooting section for common issues. (Cert issues, passwords)
-- Add Steam OpenID provider (http://flask.pocoo.org/snippets/42/)
-- Shorter uuid URLs (https://github.com/stochastic-technologies/shortuuid)
 - Rate limiting (http://flask-limiter.readthedocs.org/en/latest/)
 
 ##### Done
@@ -15,6 +13,8 @@
 - ~~Research Bandwidth/System monitor dashboards with some kind of API.~~
 - ~~Add some type of realtime monitoring and logging platform. See link below.~~
 - ~~Quality rating on server page. Since it's hard to test quality of the codec, bandwidth and latency, we should add some type of rating system on the server page to get feedback on quality.~~
+- ~~Add Steam OpenID provider (http://flask.pocoo.org/snippets/42/)~~
+
 
 ### Concerns
 - ~~Port range might need to be remapped to allow a wider range of virtual servers. Thinking 49152 through 65535 according to [source](http://stackoverflow.com/questions/218839/assigning-tcp-ip-ports-for-in-house-application-use)~~
