@@ -61,3 +61,7 @@ server.delete()
 ```
 
 and that should do it.
+
+
+#### Steam API Key Registration
+http://steamcommunity.com/dev/apikey
