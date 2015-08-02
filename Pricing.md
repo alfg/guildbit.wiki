@@ -1,14 +1,11 @@
-## Pricing ideas and monetization strategy
+## Pricing
 
-This is just a document to plan out ideas for monetizing the service for if it becomes more popular.
-
-Ideally, it would be nice to keep the service free and donation-based, but that relies on users actually donating to meet server costs. So this is just a way to plan ahead.
+Ideally, it would be nice to keep the service free and donation-based, but that relies on users actually donating to meet server costs.
 
 #### Free
 - No registration (may change in the future)
-- 10 slots
+- 15 slots
 - No admin features or advanced capabilities
-- This is just to gain active users
 - Offer upgrades/ads?
 - $0.00/Free
 
@@ -27,11 +24,10 @@ Ideally, it would be nice to keep the service free and donation-based, but that 
 
 | Slots | Duration | Price |
 | ---- | ------ | ------ |
-| 10 | 4-24 Hours | $0.00 |
+| 15 | 4-24 Hours | $0.00 |
 | 25 | 7 Days | $2.00 |
 | 25 | 14 Days | $3.00 |
 | 25 | 30 Days | $5.00 |
-
 
 
 ## Questions
