@@ -1,5 +1,16 @@
 Some common commands and fixes used throughout the app.
 
+#### Activating Admin
+Guildbit only has authentication for admin usage at the moment. You can register your account by visiting `http://{YOUR_APP}/login` to register via Steam's OpenID authentication. You will need to have a Steam API Key registered (see below).
+
+Once registered, you can log into your database and set the user's account role to 1. 1 is an admin account. You should then be able to access the /admin route.
+
+`UPDATE user SET role = 1 WHERE id = 1;`
+
+You should then be able to access `http://{YOUR APP}/admin`.
+
+You only need to do this for the first account registered. Any other accounts can be updated to an admin role within the admin control panel.
+
 #### Inspecting Celery queues
 `celery inspect scheduled --app=app.tasks`
 
@@ -61,6 +72,20 @@ server.delete()
 ```
 
 and that should do it.
+
+#### Updating Translations
+To update translations, edit the `po` files for the respective language using a PO Editor, or any text editor. 
+
+Once updated, run the following command from the project root:
+
+```
+pybabel compile -f -d app/translations
+```
+
+This will compile the `.po` files into `.mo`, which are an optimized version of the translation to be used by the application. The activated languages in `settings.py` should work based on the browser's language settings. Or you can just set the cookie: `language` to `fr`.
+
+Refer to this guide for further info on pybabel:
+http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xiv-i18n-and-l10n
 
 
 #### Steam API Key Registration
