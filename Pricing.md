@@ -11,7 +11,7 @@ Ideally, it would be nice to keep the service free and donation-based, but that 
 
 #### Upgrades
 - [x] No registration (token based)
-- [x] Starting at 25 slots/1 week
+- [x] Starting at 50 slots/1 week
 - [x] Coinbase/Stripe/Paypal integration
 - [x] User purchases a package. Email is sent to user with unique url which leads to a custom server creation form.
 - [x] SuperUser account for Mumble server
@@ -25,9 +25,9 @@ Ideally, it would be nice to keep the service free and donation-based, but that 
 | Slots | Duration | Price |
 | ---- | ------ | ------ |
 | 15 | 4-24 Hours | $0.00 |
-| 25 | 7 Days | $2.00 |
-| 25 | 14 Days | $3.00 |
-| 25 | 30 Days | $5.00 |
+| 50 | 7 Days | $2.00 |
+| 50 | 14 Days | $3.00 |
+| 50 | 30 Days | $5.00 |
 
 
 ## Questions
