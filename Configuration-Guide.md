@@ -138,6 +138,7 @@ if DOCKER_TEST:
         'username': '',
         'password': ''
     }]
+```
 
 ### Admin Hosting Packages
 Hosting packages are configured here. Just list the name, slots and duration of each package.
@@ -147,6 +148,7 @@ https://guildbit.com/admin/tokens/
 
 This configuration is ONLY for when creating premium servers from the Admin panel. To configure purchasable upgrade packages for end users, you will still need to manually edit: https://github.com/alfg/guildbit/blob/master/app/templates/upgrade.html
 
+```python
 PACKAGES = [
     {
         'name': 'PACKAGE-Test',
