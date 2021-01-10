@@ -101,3 +101,8 @@ Create `/etc/docker/daemon.json` and add:
     "userland-proxy": false
 }
 ```
+
+Restart `dockerd`:
+```
+sudo systemctl restart docker
+```
