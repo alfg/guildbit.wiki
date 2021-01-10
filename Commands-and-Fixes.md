@@ -90,3 +90,14 @@ http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xiv-i18n-and-l1
 
 #### Steam API Key Registration
 http://steamcommunity.com/dev/apikey
+
+
+#### Disabling docker-proxy on Murmur Servers
+This can reduce memory usage drastically since Docker will run a proxy for each port, unless this is disabled.
+
+Create `/etc/docker/daemon.json` and add:
+```json
+{
+    "userland-proxy": false
+}
+```
